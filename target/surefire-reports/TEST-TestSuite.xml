@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="51.776" tests="10" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="55.592" tests="10" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="17"/>
     <property name="webdriver.chrome.driver" value="C:\Users\lenovo\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe"/>
@@ -16,7 +16,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17.0.1\bin"/>
-    <property name="sun.java.command" value="C:\Users\lenovo\AppData\Local\Temp\surefire5868939380201494829\surefirebooter-20260608124909203_3.jar C:\Users\lenovo\AppData\Local\Temp\surefire5868939380201494829 2026-06-08T12-49-08_890-jvmRun1 surefire-20260608124909203_1tmp surefire_0-20260608124909203_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\lenovo\AppData\Local\Temp\surefire9277353768084409225\surefirebooter-20260608173925786_3.jar C:\Users\lenovo\AppData\Local\Temp\surefire9277353768084409225 2026-06-08T17-39-25_453-jvmRun1 surefire-20260608173925786_1tmp surefire_0-20260608173925786_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\lenovo\Downloads\ai-self-healing-framework\ai-self-healing-framework\target\test-classes;C:\Users\lenovo\Downloads\ai-self-healing-framework\ai-self-healing-framework\target\classes;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-java\4.18.1\selenium-java-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-api\4.18.1\selenium-api-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.18.1\selenium-chrome-driver-4.18.1.jar;C:\Users\lenovo\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.18.1\selenium-chromium-driver-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-json\4.18.1\selenium-json-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.18.1\selenium-manager-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v120\4.18.1\selenium-devtools-v120-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v121\4.18.1\selenium-devtools-v121-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v122\4.18.1\selenium-devtools-v122-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.18.1\selenium-devtools-v85-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.18.1\selenium-edge-driver-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.18.1\selenium-firefox-driver-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-http\4.18.1\selenium-http-4.18.1.jar;C:\Users\lenovo\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.18.1\selenium-ie-driver-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.18.1\selenium-remote-driver-4.18.1.jar;C:\Users\lenovo\.m2\repository\com\google\guava\guava\33.0.0-jre\guava-33.0.0-jre.jar;C:\Users\lenovo\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\lenovo\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\lenovo\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\lenovo\.m2\repository\org\checkerframework\checker-qual\3.41.0\checker-qual-3.41.0.jar;C:\Users\lenovo\.m2\repository\com\google\errorprone\error_prone_annotations\2.23.0\error_prone_annotations-2.23.0.jar;C:\Users\lenovo\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.23.1-alpha\opentelemetry-semconv-1.23.1-alpha.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-api\1.35.0\opentelemetry-api-1.35.0.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-context\1.35.0\opentelemetry-context-1.35.0.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.35.0\opentelemetry-exporter-logging-1.35.0.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.35.0\opentelemetry-sdk-common-1.35.0.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.35.0\opentelemetry-sdk-extension-autoconfigure-spi-1.35.0.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.35.0\opentelemetry-sdk-extension-autoconfigure-1.35.0.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.35.0-alpha\opentelemetry-api-events-1.35.0-alpha.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.35.0\opentelemetry-sdk-trace-1.35.0.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.35.0-alpha\opentelemetry-extension-incubator-1.35.0-alpha.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.35.0\opentelemetry-sdk-1.35.0.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.35.0\opentelemetry-sdk-metrics-1.35.0.jar;C:\Users\lenovo\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.35.0\opentelemetry-sdk-logs-1.35.0.jar;C:\Users\lenovo\.m2\repository\net\bytebuddy\byte-buddy\1.14.12\byte-buddy-1.14.12.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-os\4.18.1\selenium-os-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.18.1\selenium-safari-driver-4.18.1.jar;C:\Users\lenovo\.m2\repository\org\seleniumhq\selenium\selenium-support\4.18.1\selenium-support-4.18.1.jar;C:\Users\lenovo\.m2\repository\io\github\bonigarcia\webdrivermanager\5.7.0\webdrivermanager-5.7.0.jar;C:\Users\lenovo\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\lenovo\.m2\repository\com\github\docker-java\docker-java\3.3.5\docker-java-3.3.5.jar;C:\Users\lenovo\.m2\repository\com\github\docker-java\docker-java-core\3.3.5\docker-java-core-3.3.5.jar;C:\Users\lenovo\.m2\repository\com\github\docker-java\docker-java-api\3.3.5\docker-java-api-3.3.5.jar;C:\Users\lenovo\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\lenovo\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\lenovo\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\lenovo\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\lenovo\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\lenovo\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\lenovo\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\lenovo\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.5\docker-java-transport-httpclient5-3.3.5.jar;C:\Users\lenovo\.m2\repository\com\github\docker-java\docker-java-transport\3.3.5\docker-java-transport-3.3.5.jar;C:\Users\lenovo\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\lenovo\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\lenovo\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\lenovo\.m2\repository\org\apache\commons\commons-compress\1.26.0\commons-compress-1.26.0.jar;C:\Users\lenovo\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\lenovo\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\lenovo\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\lenovo\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\lenovo\.m2\repository\org\testng\testng\7.9.0\testng-7.9.0.jar;C:\Users\lenovo\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\lenovo\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\lenovo\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\lenovo\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\lenovo\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\lenovo\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\lenovo\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\lenovo\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\lenovo\.m2\repository\org\slf4j\slf4j-simple\2.0.12\slf4j-simple-2.0.12.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\lenovo\AppData\Local\Temp\surefire5868939380201494829\surefirebooter-20260608124909203_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\lenovo\AppData\Local\Temp\surefire9277353768084409225\surefirebooter-20260608173925786_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.1+12-LTS-39"/>
@@ -59,7 +59,7 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="testValidLogin" classname="com.aihealing.tests.LoginTest" time="1.957">
+  <testcase name="testValidLogin" classname="com.aihealing.tests.LoginTest" time="3.262">
     <system-out><![CDATA[...
 ... TestNG 7.9.0 by Cédric Beust (cedric@beust.com)
 ...
@@ -79,13 +79,13 @@
 ]]></system-out>
     <system-err><![CDATA[[TestNG-test-Smoke Tests-1] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
 [TestNG-test-Smoke Tests-1] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\lenovo\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
-Jun 08, 2026 12:49:15 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Jun 08, 2026 5:39:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-Jun 08, 2026 12:49:15 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Jun 08, 2026 5:39:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="testValidLogin" classname="com.aihealing.tests.LoginTest" time="1.924">
+  <testcase name="testValidLogin" classname="com.aihealing.tests.LoginTest" time="2.1">
     <system-out><![CDATA[✅ PASSED: testValidLogin
 
 ============================================================
@@ -106,13 +106,13 @@ WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need t
 ]]></system-out>
     <system-err><![CDATA[[TestNG-test-Regression - Login Module-1] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
 [TestNG-test-Regression - Login Module-1] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\lenovo\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
-Jun 08, 2026 12:49:24 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Jun 08, 2026 5:39:45 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-Jun 08, 2026 12:49:24 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Jun 08, 2026 5:39:45 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="testLogout" classname="com.aihealing.tests.LoginTest" time="5.272">
+  <testcase name="testLogout" classname="com.aihealing.tests.LoginTest" time="5.537">
     <system-out><![CDATA[✅ PASSED: testValidLogin
 
 ▶️  Starting: testLogout
@@ -122,7 +122,7 @@ WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need t
 ✅ Found element normally: Logout Button
 ]]></system-out>
   </testcase>
-  <testcase name="testInvalidPassword" classname="com.aihealing.tests.LoginTest" time="2.803">
+  <testcase name="testInvalidPassword" classname="com.aihealing.tests.LoginTest" time="2.344">
     <system-out><![CDATA[✅ PASSED: testLogout
 
 ▶️  Starting: testInvalidPassword
@@ -131,7 +131,7 @@ WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need t
 ✅ Found element normally: Login Submit Button
 ]]></system-out>
   </testcase>
-  <testcase name="testInvalidUsername" classname="com.aihealing.tests.LoginTest" time="3.908">
+  <testcase name="testInvalidUsername" classname="com.aihealing.tests.LoginTest" time="3.046">
     <system-out><![CDATA[✅ PASSED: testInvalidPassword
 
 ▶️  Starting: testInvalidUsername
@@ -140,7 +140,7 @@ WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need t
 ✅ Found element normally: Login Submit Button
 ]]></system-out>
   </testcase>
-  <testcase name="testEmptyCredentials" classname="com.aihealing.tests.LoginTest" time="2.256">
+  <testcase name="testEmptyCredentials" classname="com.aihealing.tests.LoginTest" time="1.9">
     <system-out><![CDATA[✅ PASSED: testInvalidUsername
 
 ▶️  Starting: testEmptyCredentials
@@ -149,7 +149,7 @@ WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need t
 ✅ Found element normally: Login Submit Button
 ]]></system-out>
   </testcase>
-  <testcase name="testAIHealsBrokenCheckboxLocator" classname="com.aihealing.tests.DynamicElementsTest" time="1.527">
+  <testcase name="testAIHealsBrokenCheckboxLocator" classname="com.aihealing.tests.DynamicElementsTest" time="1.469">
     <system-out><![CDATA[✅ PASSED: testEmptyCredentials
 
 ============================================================
@@ -170,14 +170,14 @@ WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need t
 ]]></system-out>
     <system-err><![CDATA[[TestNG-test-AI Healing Demo Tests-1] INFO io.github.bonigarcia.wdm.WebDriverManager - Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
 [TestNG-test-AI Healing Demo Tests-1] INFO io.github.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\lenovo\.cache\selenium\chromedriver\win64\148.0.7778.178\chromedriver.exe
-Jun 08, 2026 12:49:46 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+Jun 08, 2026 5:40:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find CDP implementation matching 148
-Jun 08, 2026 12:49:46 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+Jun 08, 2026 5:40:06 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
 WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.18.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
-  ❌ Claude API error: 400 - {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CbqPQKxttoP5gKZvK5jLk"}
+  ❌ Claude API error: 400 - {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CbqmYHKvf4QhR4ZpL8x6b"}
 ]]></system-err>
   </testcase>
-  <testcase name="testDropdownSelection" classname="com.aihealing.tests.DynamicElementsTest" time="0.982">
+  <testcase name="testDropdownSelection" classname="com.aihealing.tests.DynamicElementsTest" time="1.585">
     <system-out><![CDATA[✅ PASSED: testAIHealsBrokenCheckboxLocator
 
 ▶️  Starting: testDropdownSelection
@@ -185,10 +185,10 @@ WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need t
 🤖 Calling Claude AI for healing...
   📡 Sending DOM snapshot to Claude API...
 ]]></system-out>
-    <system-err><![CDATA[  ❌ Claude API error: 400 - {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CbqPQQ9Qr11LYmtUHiBiZ"}
+    <system-err><![CDATA[  ❌ Claude API error: 400 - {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CbqmYMbQN34YQMEW5Gkxo"}
 ]]></system-err>
   </testcase>
-  <testcase name="testDynamicLoading" classname="com.aihealing.tests.DynamicElementsTest" time="5.94">
+  <testcase name="testDynamicLoading" classname="com.aihealing.tests.DynamicElementsTest" time="6.053">
     <system-out><![CDATA[✅ PASSED: testDropdownSelection
 
 ▶️  Starting: testDynamicLoading
@@ -196,10 +196,10 @@ WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need t
 🤖 Calling Claude AI for healing...
   📡 Sending DOM snapshot to Claude API...
 ]]></system-out>
-    <system-err><![CDATA[  ❌ Claude API error: 400 - {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CbqPQrFo9qi8TMrrccFCT"}
+    <system-err><![CDATA[  ❌ Claude API error: 400 - {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CbqmYs1DxbppkLeCxinKK"}
 ]]></system-err>
   </testcase>
-  <testcase name="testAddRemoveElements" classname="com.aihealing.tests.DynamicElementsTest" time="1.127">
+  <testcase name="testAddRemoveElements" classname="com.aihealing.tests.DynamicElementsTest" time="1.453">
     <system-out><![CDATA[✅ PASSED: testDynamicLoading
 
 ▶️  Starting: testAddRemoveElements
@@ -207,7 +207,7 @@ WARNING: Unable to find version of CDP to use for 148.0.7778.217. You may need t
 🤖 Calling Claude AI for healing...
   📡 Sending DOM snapshot to Claude API...
 ]]></system-out>
-    <system-err><![CDATA[  ❌ Claude API error: 400 - {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CbqPQwAUREpEqdV9deGVM"}
+    <system-err><![CDATA[  ❌ Claude API error: 400 - {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CbqmYxZbNyb5cksEhJMc8"}
 ]]></system-err>
   </testcase>
 </testsuite>

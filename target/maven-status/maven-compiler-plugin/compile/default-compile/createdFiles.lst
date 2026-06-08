@@ -1,6 +1,7 @@
 com\aihealing\ai\ClaudeHealingEngine$HealingRecord.class
 com\aihealing\base\BaseTest.class
 com\aihealing\listeners\ExtentReportListener.class
+com\aihealing\utils\ScreenshotUtil.class
 com\aihealing\pages\LoginPage.class
 com\aihealing\utils\ConfigManager.class
 com\aihealing\ai\ClaudeHealingEngine.class
