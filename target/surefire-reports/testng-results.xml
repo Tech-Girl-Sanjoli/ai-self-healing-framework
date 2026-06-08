@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-08T12:49:11 IST" name="AI Self-Healing Test Suite" finished-at="2026-06-08T12:50:00 IST" duration-ms="49674">
+    <groups>
+    </groups>
+    <test started-at="2026-06-08T12:49:11 IST" name="Smoke Tests" finished-at="2026-06-08T12:49:20 IST" duration-ms="9258">
+      <class name="com.aihealing.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.aihealing.tests.LoginTest@38c6f217]" started-at="2026-06-08T12:49:11 IST" name="setUp" finished-at="2026-06-08T12:49:17 IST" duration-ms="6804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:com.aihealing.tests.LoginTest@38c6f217]" started-at="2026-06-08T12:49:17 IST" name="initPage" finished-at="2026-06-08T12:49:18 IST" duration-ms="97" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="testValidLogin()[pri:1, instance:com.aihealing.tests.LoginTest@38c6f217]" started-at="2026-06-08T12:49:18 IST" name="testValidLogin" description="Verify successful login with valid credentials" finished-at="2026-06-08T12:49:20 IST" duration-ms="1971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.aihealing.tests.LoginTest@38c6f217]" started-at="2026-06-08T12:49:20 IST" name="tearDown" finished-at="2026-06-08T12:49:20 IST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.aihealing.tests.LoginTest -->
+    </test> <!-- Smoke Tests -->
+    <test started-at="2026-06-08T12:49:20 IST" name="Regression - Login Module" finished-at="2026-06-08T12:49:44 IST" duration-ms="23855">
+      <class name="com.aihealing.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.aihealing.tests.LoginTest@689604d9]" started-at="2026-06-08T12:49:20 IST" name="setUp" finished-at="2026-06-08T12:49:27 IST" duration-ms="7251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:com.aihealing.tests.LoginTest@689604d9]" started-at="2026-06-08T12:49:27 IST" name="initPage" finished-at="2026-06-08T12:49:27 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="testValidLogin()[pri:1, instance:com.aihealing.tests.LoginTest@689604d9]" started-at="2026-06-08T12:49:27 IST" name="testValidLogin" description="Verify successful login with valid credentials" finished-at="2026-06-08T12:49:29 IST" duration-ms="1934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method signature="testLogout()[pri:2, instance:com.aihealing.tests.LoginTest@689604d9]" started-at="2026-06-08T12:49:29 IST" name="testLogout" description="Verify logout works after successful login" finished-at="2026-06-08T12:49:34 IST" duration-ms="5265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogout -->
+        <test-method signature="testInvalidPassword()[pri:3, instance:com.aihealing.tests.LoginTest@689604d9]" started-at="2026-06-08T12:49:34 IST" name="testInvalidPassword" description="Verify error message with wrong password" finished-at="2026-06-08T12:49:37 IST" duration-ms="2830" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidPassword -->
+        <test-method signature="testInvalidUsername()[pri:4, instance:com.aihealing.tests.LoginTest@689604d9]" started-at="2026-06-08T12:49:37 IST" name="testInvalidUsername" description="Verify error message with wrong username" finished-at="2026-06-08T12:49:41 IST" duration-ms="3915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidUsername -->
+        <test-method signature="testEmptyCredentials()[pri:5, instance:com.aihealing.tests.LoginTest@689604d9]" started-at="2026-06-08T12:49:41 IST" name="testEmptyCredentials" description="Verify error when submitting empty credentials" finished-at="2026-06-08T12:49:43 IST" duration-ms="2304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.aihealing.tests.LoginTest@689604d9]" started-at="2026-06-08T12:49:43 IST" name="tearDown" finished-at="2026-06-08T12:49:44 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.aihealing.tests.LoginTest -->
+    </test> <!-- Regression - Login Module -->
+    <test started-at="2026-06-08T12:49:44 IST" name="AI Healing Demo Tests" finished-at="2026-06-08T12:50:00 IST" duration-ms="16498">
+      <class name="com.aihealing.tests.DynamicElementsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.aihealing.tests.DynamicElementsTest@48f2bd5b]" started-at="2026-06-08T12:49:44 IST" name="setUp" finished-at="2026-06-08T12:49:49 IST" duration-ms="4726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPage()[pri:0, instance:com.aihealing.tests.DynamicElementsTest@48f2bd5b]" started-at="2026-06-08T12:49:49 IST" name="initPage" finished-at="2026-06-08T12:49:49 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="testAIHealsBrokenCheckboxLocator()[pri:1, instance:com.aihealing.tests.DynamicElementsTest@48f2bd5b]" started-at="2026-06-08T12:49:49 IST" name="testAIHealsBrokenCheckboxLocator" description="DEMO: AI heals a broken checkbox locator" finished-at="2026-06-08T12:49:50 IST" duration-ms="1533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAIHealsBrokenCheckboxLocator -->
+        <test-method signature="testDropdownSelection()[pri:2, instance:com.aihealing.tests.DynamicElementsTest@48f2bd5b]" started-at="2026-06-08T12:49:50 IST" name="testDropdownSelection" description="Test dropdown selection with AI-safe locator" finished-at="2026-06-08T12:49:51 IST" duration-ms="989" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDropdownSelection -->
+        <test-method signature="testDynamicLoading()[pri:3, instance:com.aihealing.tests.DynamicElementsTest@48f2bd5b]" started-at="2026-06-08T12:49:51 IST" name="testDynamicLoading" description="Test dynamically loaded elements" finished-at="2026-06-08T12:49:57 IST" duration-ms="5946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDynamicLoading -->
+        <test-method signature="testAddRemoveElements()[pri:4, instance:com.aihealing.tests.DynamicElementsTest@48f2bd5b]" started-at="2026-06-08T12:49:57 IST" name="testAddRemoveElements" description="Test dynamically added and removed elements" finished-at="2026-06-08T12:49:58 IST" duration-ms="1144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddRemoveElements -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.aihealing.tests.DynamicElementsTest@48f2bd5b]" started-at="2026-06-08T12:49:58 IST" name="tearDown" finished-at="2026-06-08T12:50:00 IST" duration-ms="2152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.aihealing.tests.DynamicElementsTest -->
+    </test> <!-- AI Healing Demo Tests -->
+  </suite> <!-- AI Self-Healing Test Suite -->
+</testng-results>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="classes" name="Failed suite [AI Self-Healing Test Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.aihealing.listeners.ExtentReportListener"/>
+  </listeners>
+  <test thread-count="2" parallel="classes" name="Regression - Login Module(failed)" verbose="0">
+    <classes>
+      <class name="com.aihealing.tests.LoginTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="initPage"/>
+          <include name="testLogout"/>
+        </methods>
+      </class> <!-- com.aihealing.tests.LoginTest -->
+    </classes>
+  </test> <!-- Regression - Login Module(failed) -->
+</suite> <!-- Failed suite [AI Self-Healing Test Suite] -->

@@ -1,0 +1,78 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    testng.xml — The Test Suite Configuration File
+
+    WHAT IT DOES:
+    This file tells TestNG:
+    - Which tests to run
+    - In what order
+    - How many in parallel
+    - What listeners to use
+
+    JENKINS INTEGRATION:
+    Maven Surefire Plugin reads this file automatically because we configured it in pom.xml:
+        <suiteXmlFile>testng.xml</suiteXmlFile>
+
+    PARALLEL EXECUTION EXPLAINED:
+    parallel="classes" means each TEST CLASS runs in a separate thread.
+    thread-count="2" means 2 classes run at the same time.
+
+    So if we have 3 test classes: LoginTest, DynamicElementsTest, CheckoutTest
+    → LoginTest + DynamicElementsTest run in parallel (2 threads)
+    → When one finishes, CheckoutTest starts
+
+    This SAVES TIME! 3 classes in ~half the time ⚡
+    ThreadLocal in DriverManager ensures each class gets its own browser.
+-->
+
+<suite name="AI Self-Healing Test Suite"
+       verbose="2"
+       parallel="classes"
+       thread-count="2">
+
+    <!-- Suite-level listener: handles report creation for the whole suite -->
+    <listeners>
+        <listener class-name="com.aihealing.listeners.ExtentReportListener"/>
+    </listeners>
+
+    <!-- ─── SMOKE TESTS ───────────────────────────────────────────────────── -->
+    <!--
+        Smoke Tests = Quick sanity check. Run these first to see if
+        the basic functionality works. If smoke fails, no point running full suite.
+        In Jenkins: can be triggered on every commit.
+    -->
+    <test name="Smoke Tests" preserve-order="true">
+        <classes>
+            <class name="com.aihealing.tests.LoginTest">
+                <methods>
+                    <!-- Only run the valid login test as smoke -->
+                    <include name="testValidLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- ─── REGRESSION TESTS ──────────────────────────────────────────────── -->
+    <!--
+        Regression Tests = Full suite. Run all tests to catch any regressions.
+        In Jenkins: typically run nightly or on PR merge.
+    -->
+    <test name="Regression - Login Module" preserve-order="true">
+        <classes>
+            <class name="com.aihealing.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ─── AI HEALING DEMO ───────────────────────────────────────────────── -->
+    <!--
+        This test group specifically demonstrates the AI healing capability.
+        Great to run separately for demos and presentations!
+    -->
+    <test name="AI Healing Demo Tests" preserve-order="true">
+        <classes>
+            <class name="com.aihealing.tests.DynamicElementsTest"/>
+        </classes>
+    </test>
+
+</suite>
